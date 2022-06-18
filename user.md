@@ -4,9 +4,14 @@
 - headers: ```user-id```
 - response: DetailedUser
 
-### request example
+### Request example
+```HTTP
+GET /user/ HTTP/1.1
+Host: {{host}}
+user-id: 1234
+```
 
-### response example
+### Response example
 ```JS
 {
   "userId": "1234",
