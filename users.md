@@ -2,8 +2,10 @@
 
 - endpoint: ```/users```
 - method: ```GET```
-- response: Array<DetailedUser>
-
+- response:
+```JS
+Array<DetailedUser>
+``` 
 ## Request example
 ```HTTP
 GET /users HTTP/1.1
