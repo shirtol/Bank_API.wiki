@@ -217,9 +217,9 @@ user-id: 1234
 - body: 
 ```JS
 { 
-    accountId: "1111", 
-    destinationAccountId: "5555",
-    amount: 10
+    accountId: String, 
+    destinationAccountId: String,
+    amount: Number
 }
 ```
 - response: 
@@ -236,9 +236,9 @@ user-id: 1234
 
 
 { 
-    "accountId": String, 
-    "destinationAccountId": String,
-    "amount": Number
+    "accountId": "1111", 
+    "destinationAccountId": "5555",
+    "amount": 10
 }
 ```
 
