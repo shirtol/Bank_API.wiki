@@ -8,9 +8,28 @@ Welcome to my bank API!
 
 ```JS
 {
-    "userId": string,
-    "userName": string,
-    "accounts": Array<string>
+    "userId": String,
+    "userName": String,
+    "accounts": Array<string>,
+}
+```
+
+## DetailedUser
+```JS
+{
+    "userId": String,
+    "userName": String,
+    "accounts": Array<Account>,
+}
+```
+
+## Account 
+```JS
+{
+    "id": String,
+    "cash": Number,
+    "credit": Number,
+    "permittedUsers": Array<String>,
 }
 ```
 
