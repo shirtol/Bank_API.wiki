@@ -2,7 +2,8 @@
 
 - endpoint: ```/users```
 - response: Array<User>
-response example:
+
+### Response example:
 ```JS
 [
     {
