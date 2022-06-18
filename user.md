@@ -1,17 +1,72 @@
-## Get User
+# Get User
 
 - endpoint: ```/user```
 - headers: ```user-id```
 - response: DetailedUser
 
-### Request example
+## Request example
 ```HTTP
 GET /user/ HTTP/1.1
 Host: {{host}}
 user-id: 1234
 ```
 
-### Response example
+## Response example
+```JS
+{
+  "userId": "1234",
+  "userName": "Israel Israeli",
+  "accounts": [
+    {
+      "id": "c595d8bb-9e6d-476f-a438-fc6926e1c242",
+      "cash": 2500,
+      "credit": 1000,
+      "permittedUsers": [
+        "1234",
+        "2468"
+      ]
+    },
+    {
+      "id": "c595d8cc-9e6d-476f-a438-fc6926e1c242",
+      "cash": 1120,
+      "credit": 0,
+      "permittedUsers": [
+        "1234"
+      ]
+    }
+  ]
+}
+```
+
+# Cash Deposit
+
+- endpoint: ```/user/cash/deposit```
+- method: ```PUT```
+- headers: ```user-id```
+- body: 
+```JS
+{
+    accountId: String, 
+    amount: Number
+}
+```
+- response: DetailedUser
+
+## Request example
+```HTTP
+PUT /user/cash/deposit HTTP/1.1
+Host: {{host}}
+Content-Type: application/json
+user-id: 1234
+
+
+{ 
+"accountId": "023bacfa-67d4-4451-bbf6-ea23cdd92e3b", 
+"amount": 200
+}
+```
+
+## Response example
 ```JS
 {
   "userId": "1234",
