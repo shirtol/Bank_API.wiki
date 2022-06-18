@@ -1,13 +1,3 @@
-## User Object
-
-```JS
-{
-    "userId": string,
-    "userName": string,
-    "accounts": Array<string>
-}
-```
-
 ## Get All Users
 
 - endpoint: ```/users```
