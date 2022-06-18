@@ -22,7 +22,7 @@ Every page includes details about all the relevant request and specific details 
 {
     "userId": String,
     "userName": String,
-    "accounts": Array<string>,
+    "accounts": Array<String>,
 }
 ```
 
