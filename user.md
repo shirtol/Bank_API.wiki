@@ -222,7 +222,10 @@ user-id: 1234
     amount: 10
 }
 ```
-- response: Array<Account>
+- response: 
+```JS
+Array<Account>
+``` 
 
 ## Request example
 ```HTTP
