@@ -2,9 +2,9 @@
 
 Welcome to my bank API!
 
-## Types
+# Types
 
-### User
+## User
 
 ```JS
 {
