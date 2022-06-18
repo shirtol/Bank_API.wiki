@@ -1,10 +1,22 @@
 # Bank API
 
+## Description
 Welcome to my bank API!
 
-# Types
+This documentation includes guidelines and examples for a bank API.
 
-## User
+Every page includes details about all the relevant request and specific details for each request:
+- endpoint
+- method
+- headers (if exist)
+- body (if exist)
+- response type
+- request example
+- response example
+
+## Types
+
+### User
 
 ```JS
 {
@@ -14,7 +26,7 @@ Welcome to my bank API!
 }
 ```
 
-## DetailedUser
+### DetailedUser
 ```JS
 {
     "userId": String,
@@ -23,7 +35,7 @@ Welcome to my bank API!
 }
 ```
 
-## Account 
+### Account 
 ```JS
 {
     "id": String,
