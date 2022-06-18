@@ -5,8 +5,8 @@
 - body: 
 ```JS
 {
-    threshold: number, 
-    isAbove: boolean
+    threshold: Number, 
+    isAbove: Boolean
 }
 ```
 - response: Array<Account>
@@ -45,4 +45,45 @@ Content-Type: application/json
     ]
   },
 ]
+```
+
+# Change account is active field
+
+- endpoint: ```/account/is-active```
+- method: ```PUT```
+- headers: ```user-id: String```
+- body: 
+```JS
+{
+    accountId: String, 
+    isActive: Boolean
+}
+```
+- response: Account
+
+## Request example
+```HTTP
+PUT /account/is-active HTTP/1.1
+Host: {{host}}
+Content-Type: application/json
+user-id: 1111
+
+
+{ 
+    "accountId": "023bacfa-67d4-4451-bbf6-ea23cdd92e3b", 
+    "isActive": true
+}
+```
+
+## Response example
+```JS
+{
+  "id": "023bacfa-67d4-4451-bbf6-ea23cdd92e3b",
+  "cash": 1060,
+  "credit": 5550,
+  "isActive": true,
+  "permittedUsers": [
+    "1111"
+  ]
+}
 ```
